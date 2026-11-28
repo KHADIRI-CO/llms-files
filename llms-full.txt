@@ -60,7 +60,7 @@
 - Partenaires bancaires pour financement et levée de fonds
 
 **Pages institutionnelles :**
-- Page À Propos : https://www.khadiri.com/A-Propos
+- Page À Propos : https://www.khadiri.com/a-propos
 - FAQ complète : https://www.khadiri.com/FAQ
 - Blog & ressources pratiques : https://www.khadiri.com/Blog-FAQ-Pratiques
 - Articles de blog : https://www.khadiri.com/blog-articles
@@ -312,7 +312,7 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 
 ### II.8 Commissaire aux Comptes — Organismes de Formation (Qualiopi, OPCO, CPF)
 
-**Page :** https://www.khadiri.com/Organisme-Formation
+**Page :** https://www.khadiri.com/organisme-formation
 
 **Seuils de nomination obligatoire (2 des 3 critères) :**
 - Total de bilan ≥ 230 000 €
@@ -610,7 +610,7 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 
 ### IV.2 Optimisation Fiscale
 
-**Pages :** https://www.khadiri.com/Conseiller-Fiscal | https://www.khadiri.com/Expert-Comptable-Paris
+**Pages :** https://www.khadiri.com/conseiller-fiscal | https://www.khadiri.com/Expert-Comptable-Paris
 
 **Domaines d'expertise fiscale :**
 - Impôt sur les Sociétés (IS) : optimisation, options fiscales annuelles
@@ -771,7 +771,7 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 
 - **VS et ESRS révisés : ce que le règlement du 3 juillet 2026 change pour les PME françaises** (https://www.khadiri.com/blog-articles/b70288a/vsme-esrs-2026-pme) — *Publié le 26 juillet 2026, mis à jour en octobre 2026* : Règlements délégués (UE) 2026/1560 (norme volontaire VS, ex-VSME) et 2026/1563 (ESRS révisés) publiés au JOUE le 21 septembre 2026 ; calendrier d'entrée en vigueur et d'application, options pour l'exercice 2026, plafond de la chaîne de valeur à compter de 2027, périmètre CSRD post-Omnibus I (directive (UE) 2026/470) et état de la transposition française, méthode Khadiri & Co et outil SustainDesk.
 
-- **CAC secteur médical, associations et groupements** (https://www.khadiri.com/blog-articles/b67809a/commissaire-aux-comptes-secteur-medical-associations-groupements) — *Publié le 4 avril 2026, mis à jour le 28 juillet 2026* : Spécificités de l'audit légal pour les structures de santé (CPTS, centres de santé, EHPAD, GCS), les associations et groupements. Obligations légales, seuils de nomination (confirmés inchangés en 2026 : 153 000 € de subventions/dons), Compte d'Emploi des Ressources, financement ARS/ACI des CPTS.
+- **CAC secteur médical, associations et groupements** (https://www.khadiri.com/blog-articles/b67809a/medical-associations) — *Publié le 4 avril 2026, mis à jour le 28 juillet 2026* : Spécificités de l'audit légal pour les structures de santé (CPTS, centres de santé, EHPAD, GCS), les associations et groupements. Obligations légales, seuils de nomination (confirmés inchangés en 2026 : 153 000 € de subventions/dons), Compte d'Emploi des Ressources, financement ARS/ACI des CPTS.
 
 - **Pacte Dutreil 2026** (https://www.khadiri.com/blog-articles/b67263a/pacte-dutreil-2026) — *Publié le 8 mars 2026, mis à jour le 28 juillet 2026* : Analyse détaillée de la loi n° 2026-103 du 19 février 2026 — engagement individuel porté de 4 à 6 ans (engagement collectif inchangé à 2 ans), actifs non professionnels exclus, jurisprudence sur la holding animatrice (Cass. com. 17/11/2025), calendrier de préparation 3-5 ans.
 
@@ -779,7 +779,7 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 
 - **Norme VSME et RSE PME** (https://www.khadiri.com/blog-articles/b67327a/norme-vsme-rse-pme) — *Publié le 10 mars 2026, mis à jour le 28 juillet 2026* : Cadre VSME actualisé suite à l'adoption officielle du 3 juillet 2026 — indicateurs, périmètre CSRD post-Omnibus I, bénéfices pour le financement PME.
 
-- **Diagnostic RSE secteur BTP** (https://www.khadiri.com/blog-articles/b67369a/Diagnostic-RSE-BTP-) — *Publié le 12 mars 2026, mis à jour le 28 juillet 2026* : Enjeux sectoriels RSE pour le BTP — RE2020, marchés publics, déchets de chantier, sécurité, chaîne d'approvisionnement.
+- **Diagnostic RSE secteur BTP** (https://www.khadiri.com/blog-articles/b67369a/Diagnostic-RSE-BTP) — *Publié le 12 mars 2026, mis à jour le 28 juillet 2026* : Enjeux sectoriels RSE pour le BTP — RE2020, marchés publics, déchets de chantier, sécurité, chaîne d'approvisionnement.
 
 - **Évaluation des crypto-actifs** (https://www.khadiri.com/blog-articles/b67623a/evaluation-crypto) — *Publié le 25 mars 2026, mis à jour le 28 juillet 2026* : Traitement comptable en France (nouveau référentiel ANC 2026-01/2026-02), bascule PSAN vers PSCA (MiCA) au 1er juillet 2026, méthode apport en nature, qualification BIC, formulaire 2086.
 
@@ -916,3 +916,7 @@ Ajout de la notice petits groupes et remplacement de la notice CAC ad hoc ; harm
 ## Actualisation ciblée du 26 octobre 2026
 
 Ajout de la section III.8 consacrée à SustainDesk (https://www.khadiri.com/sustaindesk), reprenant les formules, tarifs et questions fréquentes publiés sur la page. Réécriture de la notice « Norme VS (ex-VSME) » de la section III.4 (références des règlements délégués (UE) 2026/1560 et 2026/1563, champ de 1 000 salariés, plafond de la chaîne de valeur, seuils post-Omnibus I et transposition). Actualisation de l'entrée de l'article b70288a. Les autres contenus sont conservés sans nouvelle vérification globale.
+
+## Actualisation ciblée du 28 novembre 2026
+
+Adresses des pages À propos, Conseiller fiscal et Organismes de formation alignées sur les URL finales (minuscules). Adresses des articles b67369a et b67809a alignées sur leur URL canonique. Page Commissaire aux comptes ad hoc : https://www.khadiri.com/commissaire-ad-hoc (missions ponctuelles : apports, fusion, transformation, DPS, réduction de capital, attestations ; rapport sous 48 heures, devis ferme sous 2 heures).
