@@ -28,7 +28,7 @@
 - 500+ clients accompagnés (TPE, PME, ETI, startups, associations, groupes)
 - 99 % de taux de recommandation (vérifié par la Société des Avis Garantis)
 - Note 9,9/10 — 99 avis certifiés
-- Réactivité : réponse sous 24h, devis sous 2h pour missions express
+- Réactivité : réponse sous 2 h, devis sous 2 h
 - Paie éditée sous 24h
 
 **Périmètre géographique :** Paris, Île-de-France, France entière (missions 100 % dématérialisées disponibles). Filiales à l'étranger traitées via réseau de correspondants (Europe, Maghreb, Afrique subsaharienne).
@@ -625,7 +625,7 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 - Intégration fiscale : compensation résultats des filiales, traitement groupe comme entité unique
 - Régime mère-fille : exonération quasi-totale IS sur dividendes remontés
 - Apport-cession (art. 150-0 B ter) : report d'imposition des plus-values, réinvestissement économique
-- Pacte Dutreil : abattement 75 % sur la base imposable pour transmission d'entreprise familiale
+- Pacte Dutreil : exonération de 75 % des droits de mutation à titre gratuit (CGI, art. 787 B) ; depuis le 21 février 2026, engagement individuel de conservation de 6 ans et exclusion de certains actifs non professionnels — article : https://www.khadiri.com/blog-articles/b67263a/pacte-dutreil-2026
 
 **Pacte Dutreil 2026 — Points clés (loi n° 2026-103 du 19 février 2026, applicable aux transmissions consenties à compter du 21 février 2026) :**
 - Exonération 75 % maintenue, régime recentré et non supprimé
