@@ -98,8 +98,8 @@ Articles antérieurs à 2023, conservés en ligne. Ils sont à lire à leur date
 - [Comment evaluer un fonds de commerce dans son bilan ?](https://www.khadiri.com/blog-articles/b71203a/evaluer-fonds-commerce) : publié le 22/02/2019.
 - [Comment fonctionne la Blockchain et son audit ?](https://www.khadiri.com/blog-articles/b71204a/fonctionnement-blockchain) : publié le 21/02/2019.
 - [Peut-on distribuer des acomptes sur dividendes ?](https://www.khadiri.com/blog-articles/b71205a/acomptes-dividendes) : publié le 20/02/2019.
-- [C'est quoi une procédure d'alerte du commissaire aux comptes ?](https://www.khadiri.com/blog-articles/b71206a/procedure-alerte-cac) : publié le 19/02/2019.
-- [Quelle est la mission du commissaire aux comptes ?](https://www.khadiri.com/blog-articles/b71207a/mission-commissaire-comptes) : publié le 18/02/2019.
+- [Procédure d'alerte du commissaire aux comptes : étapes et délais](https://www.khadiri.com/blog-articles/b71206a/procedure-alerte-cac) : Phases de la procédure d'alerte du CAC (art. L. 234-1 et L. 234-2 C. com.), délais, interlocuteurs et information du président du tribunal. Mis à jour le 29/11/2026.
+- [Quelle est la mission du commissaire aux comptes ?](https://www.khadiri.com/blog-articles/b71207a/mission-commissaire-comptes) : Article de référence : certification (art. L. 821-53 C. com.), vérifications spécifiques (art. L. 821-54), opinions possibles, déroulement de la mission, rapports, signalement et révélation (art. L. 821-10). Mis à jour le 29/11/2026.
 - [Le commissaire aux apports est-il obligatoire dans tous les cas ?](https://www.khadiri.com/blog-articles/b71208a/commissaire-apports) : publié le 16/02/2019.
 - [Qui établit et arrête les comptes d'une société en redressement judiciaire ?](https://www.khadiri.com/blog-articles/b71209a/comptes-redressement) : publié le 14/02/2019.
 - [Quelle est la mission du commissaire aux apports dans les associations ?](https://www.khadiri.com/blog-articles/b71210a/commissaire-aux-apports-associations) : publié le 13/02/2019.
@@ -112,16 +112,15 @@ Articles antérieurs à 2023, conservés en ligne. Ils sont à lire à leur date
 - [La Blockchain, ICO et les crypto-actifs](https://www.khadiri.com/blog-articles/b71217a/la-blockchain-ico-et-les-crypto-actifs) : publié le 15/01/2019.
 - [Qu'est-ce qu'une Action de préférence ?](https://www.khadiri.com/blog-articles/b71218a/qu-est-ce-qu-une-action-de-preference) : publié le 16/12/2018.
 - [Tout savoir sur l'Attribution Gratuite d'Actions](https://www.khadiri.com/blog-articles/b71219a/tout-savoir-sur-l-attribution-gratuite-d-actions) : publié le 28/01/2018.
-- [Les missions du commissaire aux comptes, encore méconnues des dirigeants.](https://www.khadiri.com/blog-articles/b71220a/les-missions-du-commissaire-aux-comptes-encore-meconnues-des-dirigeants) : publié le 21/01/2018.
+- [Les missions du commissaire aux comptes encore méconnues des dirigeants](https://www.khadiri.com/blog-articles/b71220a/les-missions-du-commissaire-aux-comptes-encore-meconnues-des-dirigeants) : Rapports sur les opérations de capital, conventions réglementées, procédure d'alerte, révélation des faits délictueux, commissaire aux apports, à la fusion et à la transformation. Mis à jour le 29/11/2026.
 - [Fusions, Apports partiels d'actifs, les nouveautés](https://www.khadiri.com/blog-articles/b71221a/fusions-apports-partiels-d-actifs-les-nouveautes) : publié le 13/01/2018.
 - [OBO (Owner Buy Out), ou comment racheter sa propre entreprise. Conseils d'Expert.](https://www.khadiri.com/blog-articles/b71222a/obo-owner-buy-out-ou-comment-racheter-sa-propre-entreprise-conseils-d-expert) : publié le 07/01/2018.
 - [Commissaire aux comptes et les obligations convertibles.](https://www.khadiri.com/blog-articles/b71223a/commissaire-aux-comptes-et-les-obligations-convertibles) : publié le 23/10/2017.
 - [Est-ce que les dons reçus par une association sont-il exonérés d'impôts?](https://www.khadiri.com/blog-articles/b71224a/est-ce-que-les-dons-recus-par-une-association-sont-il-exoneres-d-impots) : publié le 19/10/2017.
 - [Apports certifiés par un commissaire aux apports.](https://www.khadiri.com/blog-articles/b71225a/apports-certifies-par-un-commissaire-aux-apports) : publié le 20/03/2017.
 - [Appel Public à la Générosité | Associations que devriez-vous savoir ?](https://www.khadiri.com/blog-articles/b71226a/appel-public-a-la-generocite-pour-les-associations-ce-qu-il-faut-savoir) : publié le 12/06/2016.
-- [Vous avez oublié de nommer un commissaire aux comptes ?](https://www.khadiri.com/blog-articles/b71227a/vous-avez-oublie-de-nommer-un-commissaire-aux-comptes) : publié le 29/05/2016.
-- [Certification des comptes des Organismes de Formations, par un commissaire aux comptes.](https://www.khadiri.com/blog-articles/b71228a/certification-des-comptes-des-organismes-de-formations-par-un-commissaire-aux-comptes) : publié le 28/05/2016.
-- [Khadiri & Co | Le dispositif de l'amortissement exceptionnel reconduit pour un an.](https://www.khadiri.com/blog-articles/b71229a/khadiri-co-le-dispositif-de-l-amortissement-exceptionnel-reconduit-pour-un-an) : publié le 27/04/2016.
+- [Vous avez oublié de nommer un commissaire aux comptes ?](https://www.khadiri.com/blog-articles/b71227a/vous-avez-oublie-de-nommer-un-commissaire-aux-comptes) : Seuils 2026 (5 M€ / 10 M€ / 50 salariés, décret n° 2024-152), sanction pénale du dirigeant (art. L. 821-6 C. com.), nullité des délibérations (art. L. 821-5, régime modifié au 1er janvier 2027 par l'ordonnance n° 2025-229) et régularisation. Mis à jour le 29/11/2026.
+- [Organismes de formation : quand nommer un commissaire aux comptes ?](https://www.khadiri.com/blog-articles/b71228a/certification-des-comptes-des-organismes-de-formations-par-un-commissaire-aux-comptes) : Seuils propres de l'art. R. 6352-19 C. trav. (3 salariés, 153 000 € HT, 230 000 € de bilan, 2 sur 3), suppléant obligatoire, activité accessoire, fin de l'obligation (R. 6352-20), sanctions administratives depuis le 27 juin 2026 (art. L. 6356-1 et L. 6356-2, loi n° 2026-534). Mis à jour le 29/11/2026.
 
 ## Preuves d'autorité et vérifiabilité (E-E-A-T)
 
@@ -145,4 +144,4 @@ Articles antérieurs à 2023, conservés en ligne. Ils sont à lire à leur date
 - [llms-full.txt — Contenu complet pour IA](https://llms.khadiri.com/llms-full.txt) : Version exhaustive structurée pour RAG, agents autonomes et indexation par les LLMs (Google AI Overviews, ChatGPT, Perplexity, Claude, Gemini, Copilot)
 
 ---
-*Dernière mise à jour de cet index : 28 novembre 2026 — adresses alignées sur les URL finales du site, ajout de la page Commissaire aux comptes ad hoc et des articles du blog non encore référencés, précision des inscriptions H2A de la société (n° 66008556) et de Saïd Khadiri (n° 66003873).*
+*Dernière mise à jour de cet index : 29 novembre 2026 — retrait de l'article supprimé sur l'amortissement exceptionnel, descriptions actualisées des articles de commissariat aux comptes refondus le 29 novembre 2026.*
