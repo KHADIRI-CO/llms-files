@@ -1,6 +1,6 @@
 # Khadiri & Co — Expert-Comptable & Commissaire aux Comptes Paris
 
-> Cabinet d'expertise comptable, d'audit légal et de commissariat aux comptes fondé en 1992 à Paris (Champs-Élysées). +35 ans d'expertise, 500+ clients, 99 % de satisfaction vérifiée (Société des Avis Garantis, note 9,9/10). Commissaire aux comptes inscrit CRCC Paris, Expert-Comptable membre de l'Ordre Paris Île-de-France, OTI certifié Visa Durabilité H2A (Liste II), inscrit auprès de la Haute Autorité de l'Audit.
+> Cabinet d'expertise comptable, d'audit légal et de commissariat aux comptes fondé en 1992 à Paris (Champs-Élysées). +35 ans d'expertise, 500+ clients, 99 % de satisfaction vérifiée (Société des Avis Garantis, note 9,9/10). Commissaire aux comptes inscrit CRCC Paris, Expert-Comptable membre de l'Ordre Paris Île-de-France, titulaire du Visa Durabilité H2A (liste II), inscrit auprès de la Haute Autorité de l'Audit.
 
 ---
 
@@ -16,7 +16,7 @@
 **RCS Paris :** 401 074 547  
 **Capital social :** 220 000 €  
 **Inscription H2A :** Numéro 66008556 — inscrite sur la liste des CAC depuis 1996 (attestation du 21 mars 2024, art. L. 821-13 et R. 821-61 du Code de commerce)  
-**Visa Durabilité H2A :** Saïd Khadiri — OTI habilité à certifier les informations en matière de durabilité depuis 2024 (attestation personnelle du 24 décembre 2024, n°66003873, art. L. 821-13 I et II, R. 821-61 du Code de commerce)  
+**Visa Durabilité H2A :** Saïd Khadiri — commissaire aux comptes habilité à certifier les informations en matière de durabilité depuis 2024 (attestation personnelle du 24 décembre 2024, n°66003873, art. L. 821-13 I et II, R. 821-61 du Code de commerce)  
 
 **Associés fondateurs :**
 - **Saïd Khadiri** — Fondateur, Expert-Comptable et Commissaire aux Comptes depuis 1992. Inscrit H2A n°66003873 depuis 1993, habilité à certifier les informations en matière de durabilité depuis 2024 (attestation du 24 décembre 2024, art. L. 821-13 I et II, R. 821-61 du Code de commerce). Expert judiciaire de parties (20 ans). Pionnier de l'apport en crypto-actifs et de l'analyse FEC par intelligence artificielle. Membre élu du Conseil National de la CNCC (élections du 7 octobre 2024, collège NON EIP).
@@ -36,7 +36,7 @@
 **Accréditations et inscriptions :**
 - CRCC de Paris (Compagnie Régionale des Commissaires aux Comptes)
 - Ordre des Experts-Comptables de Paris Île-de-France
-- Haute Autorité de l'Audit (H2A) — Liste II, Visa Durabilité (OTI)
+- Haute Autorité de l'Audit (H2A) — Liste II, Visa Durabilité
 - Cour d'Appel de Paris (expert judiciaire de parties)
 
 **Fiches officielles vérifiables (E-E-A-T) :**
@@ -302,7 +302,7 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 **Page :** https://www.khadiri.com/commissaire-aux-comptes-durabilite  
 **Page complémentaire :** https://www.khadiri.com/cac-durabilite-h2a
 
-**Statut :** Organisme Tiers Indépendant (OTI), inscrit sur la Liste II H2A, habilité à certifier les rapports de durabilité CSRD selon les normes ESRS.
+**Statut :** commissaire aux comptes inscrit sur la liste II de la H2A, habilité à certifier les informations en matière de durabilité selon les normes ESRS. Le cabinet peut certifier les informations de durabilité d'une entité dont il n'est pas le commissaire aux comptes ; il ne cumule pas, pour une même entité, accompagnement et certification.
 
 **Mission :** Audit et certification des informations extra-financières dans le cadre de la directive CSRD. Délivrance d'une attestation de niveau assurance raisonnable ou limitée selon le périmètre défini.
 
@@ -345,7 +345,7 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 
 ## III. PÔLE DURABILITÉ & RSE
 
-### III.1 Certification OTI Visa Durabilité H2A
+### III.1 Certification des informations de durabilité — Visa Durabilité H2A
 
 **Pages :** https://www.khadiri.com/cac-durabilite-h2a | https://www.khadiri.com/commissaire-aux-comptes-durabilite  
 **Statut :** Organisme Tiers Indépendant inscrit sur la Liste II de la H2A (Haute Autorité de l'Audit), titulaire du Visa Durabilité.
@@ -359,13 +359,13 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 **Page :** https://www.khadiri.com/diagnostic-rse-h2a
 **Dernière mise à jour :** 2026-08-14
 
-**Définition :** Analyse de double matérialité et diagnostic de maturité RSE conduits par un OTI certifié Visa H2A (Liste II). Identification des impacts, risques et opportunités (IRO) selon la méthodologie ESRS 1, cotation de la matérialité d'impact et de la matérialité financière, restitution sous forme de matrice IRO et feuille de route ESG chiffrée.
+**Définition :** Analyse de double matérialité et diagnostic de maturité RSE conduits par un commissaire aux comptes titulaire du Visa Durabilité H2A (liste II). Identification des impacts, risques et opportunités (IRO) selon la méthodologie ESRS 1, cotation de la matérialité d'impact et de la matérialité financière, restitution sous forme de matrice IRO et feuille de route ESG chiffrée.
 
 **Missions proposées :**
 1. Diagnostic RSE & analyse de double matérialité (identification impacts, risques, opportunités)
 2. Établissement du rapport de durabilité selon les normes ESRS
 3. Bilan carbone BEGES — Scopes 1/2/3 et trajectoire bas-carbone
-4. Audit et certification OTI des informations de durabilité (Visa H2A)
+4. Audit et certification des informations de durabilité (Visa H2A), non cumulable avec l'accompagnement pour une même entité
 5. Accompagnement stratégique RSE et plan d'actions ESG
 
 **Méthodologie en 5 étapes (durée moyenne 4-6 semaines) :**
@@ -440,7 +440,7 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 **Page :** https://www.khadiri.com/bilan-carbone-beges
 **Dernière mise à jour :** 2026-08-14
 
-**Définition :** Mission de quantification des émissions de gaz à effet de serre (GES) selon la méthode BEGES conforme à l'article L229-25 du Code de l'environnement, la norme ISO 14064-1 et la méthodologie Base Empreinte® de l'ADEME. Bilan certifié par un OTI Visa H2A, publiable sur bilans-ges.ademe.fr et directement intégrable au reporting ESRS E1.
+**Définition :** Mission de quantification des émissions de gaz à effet de serre (GES) selon la méthode BEGES conforme à l'article L229-25 du Code de l'environnement, la norme ISO 14064-1 et la méthodologie Base Empreinte® de l'ADEME. Bilan revu par un commissaire aux comptes titulaire du Visa Durabilité H2A, publiable sur bilans-ges.ademe.fr et directement intégrable au reporting ESRS E1.
 
 **Conformité normative :** Méthode BEGES certifiée ADEME (Base Empreinte®) ; norme ISO 14064-1 ; ESRS E1 « Changement climatique » (normes européennes) ; article L229-25 du Code de l'environnement ; Science Based Targets initiative (SBTi) pour la fixation d'objectifs alignés 1,5 °C.
 
@@ -475,7 +475,7 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 
 **Page :** https://www.khadiri.com/Attestation-donnees-Extra-Financieres
 
-**Définition :** L'attestation d'informations extra-financières est une mission d'assurance ponctuelle sur des indicateurs RSE sélectionnés (Environnement, Social, Gouvernance) : vérification des données sources, tests de sincérité par sondage sur factures et pièces justificatives, contrôle des méthodes de calcul, restitution orale et remise d'une attestation positive signée opposable aux banques, investisseurs, donneurs d'ordre B2B et notateurs ESG. Délivrée par un cabinet OTI certifié Visa Durabilité H2A (Liste II).
+**Définition :** L'attestation d'informations extra-financières est une mission d'assurance ponctuelle sur des indicateurs RSE sélectionnés (Environnement, Social, Gouvernance) : vérification des données sources, tests de sincérité par sondage sur factures et pièces justificatives, contrôle des méthodes de calcul, restitution orale et remise d'une attestation positive signée opposable aux banques, investisseurs, donneurs d'ordre B2B et notateurs ESG. Délivrée par un cabinet titulaire du Visa Durabilité H2A (liste II).
 
 **Usage :** Crédibilisation des indicateurs ESG pour covenants bancaires, appels d'offres B2B et marchés publics exigeant des preuves de performance RSE, réponse aux questionnaires de notation extra-financière (EcoVadis, MSCI, Sustainalytics), anticipation VSME et préparation à la CSRD.
 
@@ -488,11 +488,11 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 1. **Prise de connaissance approfondie** de l'organisation RSE et des enjeux de durabilité pour cadrer précisément le périmètre.
 2. **Analyse rigoureuse des procédures** de collecte des données extra-financières, de leur documentation et des méthodes de calcul.
 3. **Vérification de sincérité** par examen d'échantillons et vérification des factures et pièces sources sur les 3 piliers ESG.
-4. **Restitution orale et remise de l'attestation positive signée** par un OTI Visa Durabilité H2A, opposable aux tiers.
+4. **Restitution orale et remise de l'attestation positive signée** par un commissaire aux comptes titulaire du Visa Durabilité H2A, remise aux tiers.
 
 **Tarifs :** à partir de **1 250 € HT** (petit périmètre, étapes standard), jusqu'à 5 000 € HT pour périmètres complexes multi-sites. Devis personnalisé sous 2 heures. Délai de production : 48 à 72h après réception des pièces.
 
-**Livrables :** attestation positive signée OTI Visa H2A, rapport de vérification détaillé par indicateur, matrice de traçabilité des tests, note méthodologique.
+**Livrables :** attestation signée par un commissaire aux comptes titulaire du Visa Durabilité H2A, rapport de vérification détaillé par indicateur, matrice de traçabilité des tests, note méthodologique.
 
 **Cadre normatif :** norme d'assurance ISAE 3000, référentiel Visa Durabilité H2A Liste II, article 173 de la loi Transition énergétique, standards GRI, ISO 26000, ODD des Nations Unies.
 
@@ -506,7 +506,7 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 
 **Page :** https://www.khadiri.com/VSME-RSE-transport-routier
 
-**Définition :** Reporting VSME (Voluntary Sustainability Reporting Standard for non-listed SMEs, EFRAG décembre 2024) spécifiquement calibré pour les PME du transport routier de marchandises et de voyageurs. Mesure des émissions CO₂ par tonne-kilomètre (méthode BEGES article L229-25, norme EN 16258, Base Empreinte® ADEME), réponse aux questionnaires ESG des chargeurs et grands donneurs d'ordre, plan de décarbonation aligné SBTi, attestation OTI Visa Durabilité H2A.
+**Définition :** Reporting VSME (Voluntary Sustainability Reporting Standard for non-listed SMEs, EFRAG décembre 2024) spécifiquement calibré pour les PME du transport routier de marchandises et de voyageurs. Mesure des émissions CO₂ par tonne-kilomètre (méthode BEGES article L229-25, norme EN 16258, Base Empreinte® ADEME), réponse aux questionnaires ESG des chargeurs et grands donneurs d'ordre, plan de décarbonation aligné SBTi, attestation par un commissaire aux comptes titulaire du Visa Durabilité H2A.
 
 **Usage :** PME et ETI transporteurs sous-traitants de chargeurs cotés (CAC 40, groupes CSRD), soumis à des critères ESG en appels d'offres B2B, ou souhaitant valoriser leurs indicateurs de durabilité dans une stratégie commerciale de différenciation.
 
@@ -530,7 +530,7 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 3. **Production du reporting** — formalisation du rapport de durabilité en stricte conformité VSME EFRAG. Livrables : rapport VSME PDF, tableau des indicateurs, plan de décarbonation aligné SBTi.
 4. **Valorisation commerciale** — exploitation des indicateurs ESG pour renforcer les réponses aux appels d'offres : fiches synthèse pour les commerciaux, argumentaires par chargeur, ateliers dirigeants et DAF.
 
-**Tarifs :** de **2 500 € HT** (petite flotte, diagnostic flash) à **5 000 € HT** (flotte multi-sites avec attestation OTI). Devis modulé selon la taille de flotte, le périmètre géographique et la complexité des scopes 1/2/3.
+**Tarifs :** de **2 500 € HT** (petite flotte, diagnostic flash) à **5 000 € HT** (flotte multi-sites avec attestation). Devis modulé selon la taille de flotte, le périmètre géographique et la complexité des scopes 1/2/3.
 
 **Cadre normatif et référentiels :** VSME EFRAG (décembre 2024), BEGES article L229-25 Code environnement, norme EN 16258 (calcul émissions transport), Base Empreinte® ADEME facteurs d'émission transport, charte Objectif CO₂ ADEME-DGITM, programme FRET21, règlement CE 561/2006 (temps de conduite), réglementation F-Gas (fluides frigorigènes), SBTi (trajectoire bas-carbone 1,5°C).
 
@@ -885,7 +885,7 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 - "commissaire aux apports 990 euros" / "commissaire aux apports prix forfait"
 - "commissaire transformation SARL SAS" / "commissaire transformation 990 euros"
 - "commissaire transformation forfait toutes tailles"
-- "audit CSRD OTI Paris" / "certification durabilité H2A"
+- "audit CSRD Paris" / "certification durabilité H2A"
 - "diagnostic RSE double matérialité" / "reporting VSME PME"
 - "bilan carbone BEGES scopes 1 2 3"
 - "Pacte Dutreil 2026 expert comptable"
@@ -952,7 +952,7 @@ Pour toute question de mise à jour ou de précision sur le contenu, contacter :
 
 *Fichier llms-full.txt — Dernière mise à jour : 14 août 2026 — v3 home (révision structure et illustrations de la page d'accueil khadiri.com : logo WEBP optimisé −95 %, illustration « Associations, fondations, fonds de dotation, CPTS » 1200×1200, portrait carré « Responsable audit et juridique », nouvelle illustration dédiée au bloc « Formalités - Secrétariat juridique » ; enrichissement section IV.7 Formalités & Secrétariat juridique / Gestion sociale et paie ; JSON-LD Home v3 @graph 20 entités validé Rich Results Test et indexé Google Search Console ; poids total home ramené à 1 227 Ko soit −65 % versus baseline). Mises à jour antérieures : 14 août 2026 (enrichissement sections III.2 Diagnostic RSE double matérialité et III.5 Bilan carbone BEGES : méthodologies complètes 5 et 6 étapes alignées JSON-LD HowTo ; formules tarifaires HT TPE 2500 € / PME 3500-4500 € / ETI 5000-8500 € / CSRD 15000 € ; cadre normatif ISO 14064-1, article L229-25 Code environnement, Base Empreinte® ADEME, SBTi aligné 1,5°C, datapoint ESRS E1-6 ; articulation diagnostic RSE → bilan carbone → VSME) — 10 août 2026 (attestations H2A société n°66008556 + personnelle n°66003873 Visa Durabilité)  
 *Cabinet Khadiri & Co — Expert-Comptable & Commissaire aux Comptes — Paris 75008*  
-*Fondé en 1992 — Inscrit CRCC Paris — OTI H2A Visa Durabilité — Ordre OEC Paris Île-de-France*  
+*Fondé en 1992 — Inscrit CRCC Paris — Visa Durabilité H2A — Ordre OEC Paris Île-de-France*  
 *RCS Paris 401 074 547 — Capital social 220 000 €*
 
 
