@@ -118,7 +118,7 @@ Retraitements d'élimination intra-groupe, écarts d'acquisition (goodwill), imp
 
 **Page :** https://www.khadiri.com/commissaire-apports  
 **Tarifs :** Équipements/mobilier/stocks dès 990 € HT ; fonds de commerce, brevets, marques, crypto-actifs dès 1 200 € HT ; parts sociales/actions augmentation de capital dès 1 200 € HT ; immobilier dès 1 500 € HT. Tarif minimum affiché sur le site : 990 € HT.  
-**Délai :** Rapport certifié en 48h garanti | Devis sous 2h
+**Délai :** Rapport en 48 h, dossier complet | Devis sous 2 h
 
 **Quand obligatoire :**
 - Apport > 30 000 € ou valeur totale apports en nature > 50 % capital social (SARL/SAS)
@@ -131,7 +131,7 @@ Retraitements d'élimination intra-groupe, écarts d'acquisition (goodwill), imp
 **Domaines d'évaluation :**
 - Apports immatériels : fonds de commerce, brevets, marques, propriété intellectuelle, logiciels, applications mobiles, sites internet, droit au bail, algorithmes, bases de données
 - Apports matériels : immobilier (bureaux, entrepôts), machines-outils, équipements industriels, parc informatique, flotte de véhicules, stocks
-- Crypto-actifs (spécialité unique du cabinet) : Bitcoin, stablecoins, tokens utilitaires — évaluation multicritères (cours de référence PSAN, traçabilité wallet, liquidité, volatilité) ; conformité PCG ; rapport légal motivé
+- Crypto-actifs (méthodologie documentée du cabinet) : Bitcoin, stablecoins, tokens utilitaires — évaluation multicritères (cours de référence PSAN, traçabilité wallet, liquidité, volatilité) ; conformité PCG ; rapport légal motivé
 - Apport en industrie (savoir-faire, réseau) : SAS uniquement (art. L.227-1 C.com.), valorisation par les flux futurs ou la rémunération de marché équivalente
 
 **Méthodes d'évaluation des actifs immatériels technologiques :**
@@ -154,7 +154,7 @@ Retraitements d'élimination intra-groupe, écarts d'acquisition (goodwill), imp
 - Plus de 1 000 rapports d'évaluation déjà réalisés
 - Étendue de la valeur des apports traités : de 10 000 € à 55 000 000 €
 - Méthode d'évaluation multicritères, rigoureuse et exhaustive
-- Délais de réalisation garantis : de 48h à 72h
+- Délai de remise : de 48 h à 72 h, dossier complet
 
 **Support vidéo :** Une vidéo de présentation de la mission (durée 31 secondes) est intégrée sur la page, présentée par Saïd Khadiri, fondateur et dirigeant de Khadiri & Co. Elle rappelle l'inscription du cabinet à la Haute Autorité de l'Audit (H2A) et à la CRCC de Paris, la capacité à évaluer tous types d'apports y compris les crypto-actifs, le rapport certifié en 48 heures à partir de 990 € HT, et invite à utiliser le simulateur d'honoraires en ligne pour un devis personnalisé sous 2 heures.
 
@@ -164,7 +164,7 @@ Retraitements d'élimination intra-groupe, écarts d'acquisition (goodwill), imp
 
 **Page :** https://www.khadiri.com/commissaire-transformation  
 **Tarif forfaitaire unique :** 990 € HT, quelle que soit la taille ou la forme juridique de la société — aucun devis à rallonge, aucun supplément caché (devis ferme confirmé sous 2 heures)  
-**Délai :** Rapport certifié en 48 heures ouvrées après réception du dossier complet  
+**Délai :** Rapport en 48 heures ouvrées après réception du dossier complet  
 **Process :** 100 % dématérialisé via plateforme MyUnisoft (dépôt sécurisé K-bis, statuts, bilans + signature électronique conforme eIDAS)
 
 **Objet et cadre légal :** Mission légale obligatoire lors du changement de forme juridique d'une société qui ne dispose pas déjà d'un commissaire aux comptes. Le commissaire à la transformation atteste que le montant des capitaux propres est au moins égal au capital social à la date du dernier bilan (ou d'une situation intermédiaire arrêtée à moins de 6 mois). Deux fondements textuels : article L. 224-3 du Code de commerce (transformation en SAS ou SASU) et article L. 223-43 du Code de commerce (transformation en SARL). Le rapport doit être établi et déposé au greffe préalablement à la décision de transformation. Plus de 100 missions réalisées par an par Khadiri & Co.
@@ -393,7 +393,7 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 - Matrice de double matérialité propriétaire
 - Calcul BEGES certifié ADEME (Scopes 1/2/3)
 - Plateforme SaaS ESRS pour collecte et sécurisation des données extra-financières
-- Déploiement national et DOM-TOM, 100 % dématérialisé
+- Déploiement national et outre-mer, 100 % dématérialisé
 
 **Cadre normatif :** Directive CSRD 2022/2464/UE ; ESRS 1 (principes généraux) et ESRS 2 (informations générales) ; ISO 26000 ; Global Reporting Initiative (GRI) ; Objectifs de développement durable (ODD).
 
