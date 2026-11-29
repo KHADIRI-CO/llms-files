@@ -637,14 +637,14 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 - Blog : https://www.khadiri.com/blog-articles/b67263a/pacte-dutreil-2026 *(mis à jour 28 juillet 2026)*
 
 **Crypto-actifs (spécialité) :**
-- Qualification fiscale en France : BIC pour les professionnels (formulaire 2086)
-- Traitement comptable : nouveau référentiel ANC (règlements n° 2026-01 et 2026-02 du 9 janvier 2026) précisant la comptabilisation des crypto-actifs
+- Qualification fiscale en France : plus-values des particuliers (art. 150 VH bis CGI, déclaration n° 2086) ; BIC en cas d'activité professionnelle d'achat-revente (art. 34 CGI) ; BNC pour les opérations effectuées dans des conditions analogues à celles d'un professionnel, ainsi que pour le minage et le staking (art. 92 CGI)
+- Traitement comptable : règlements ANC n° 2026-01 (toutes entreprises) et n° 2026-02 (établissements du secteur bancaire) du 9 janvier 2026, homologués par arrêté du 12 août 2026 (JO du 3 septembre 2026), applicables aux exercices ouverts à compter du 1er janvier 2027, avec application anticipée possible du règlement n° 2026-01
 - Bascule réglementaire : passage du statut PSAN au statut PSCA (MiCA) effectif depuis le 1er juillet 2026, fin de la période transitoire
 - Accompagnement : qualification fiscale des portefeuilles, mise en conformité bilan, staking, DeFi, cession de tokens, traçabilité LCB-FT
 - Blog : https://www.khadiri.com/blog-articles/b67623a/evaluation-crypto *(mis à jour le 29 novembre 2026)*
 
 **Instruments financiers startups (BSPCE) :**
-- Seuil de détention par personnes physiques abaissé de 25 % à 15 % et extension aux sous-filiales (loi de finances 2026, article 25)
+- Seuil de détention directe et continue du capital par des personnes physiques abaissé de 25 % à 15 % (art. 163 bis G CGI) et extension aux sous-filiales détenues indirectement à 75 % au moins, pour les bons attribués à compter du 1er janvier 2026 (loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 25)
 - À distinguer du régime des management packages (article 163 bis H du CGI)
 - Blog : https://www.khadiri.com/blog-articles/b67509a/instruments-startups *(mis à jour 29 novembre 2026)*
 
