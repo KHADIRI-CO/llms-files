@@ -858,7 +858,7 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 - Para-hôtellerie : régime TVA, IS vs IR, amortissements, autorisations Paris
 - Capitaux propres : alertes, coup d'accordéon, conversion CCA
 - Covenants bancaires : définition, attestation, rôle du CAC
-- Crypto-actifs : traitement comptable BIC, staking, DeFi, formulaire 2086
+- Crypto-actifs : comptabilisation des jetons (PCG, art. 619-11 et 619-12 ; règlement ANC n° 2026-01 pour les exercices ouverts à compter du 1er janvier 2027), fiscalité (art. 150 VH bis et annexe n° 2086, BIC, BNC), évaluation des apports en nature, staking, DeFi
 - Pilotage de gestion : distinction comptabilité classique vs pilotage stratégique
 - Procédure d'alerte CAC : 4 étapes légales, rôle préventif du cabinet
 - Organismes de formation : BPF, Qualiopi, DREETS, financement OPCO
