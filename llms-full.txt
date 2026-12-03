@@ -162,29 +162,32 @@ Retraitements d'élimination intra-groupe, écarts d'acquisition (goodwill), imp
 ### II.3 Commissaire à la Transformation
 
 **Page :** https://www.khadiri.com/commissaire-transformation  
-**Tarif forfaitaire unique :** 990 € HT, quelle que soit la taille ou la forme juridique de la société — aucun devis à rallonge, aucun supplément caché (devis ferme confirmé sous 2 heures)  
-**Délai :** Rapport en 48 heures ouvrées après réception du dossier complet  
-**Process :** 100 % dématérialisé via plateforme MyUnisoft (dépôt sécurisé K-bis, statuts, bilans + signature électronique conforme eIDAS)
+**Tarif forfaitaire :** 990 € HT pour une transformation en société par actions, quelle que soit la taille de la société ; aucun supplément selon la forme de départ ou la situation financière. Transformation d'une SA en SAS : sur étude préalable. Réponse à toute demande sous 2 heures.  
+**Délai :** rapport signé en 48 heures après réception du dossier complet  
+**Process :** 100 % dématérialisé via la plateforme MyUnisoft (dépôt sécurisé des pièces, signature électronique)
 
-**Objet et cadre légal :** Mission légale obligatoire lors du changement de forme juridique d'une société qui ne dispose pas déjà d'un commissaire aux comptes. Le commissaire à la transformation atteste que le montant des capitaux propres est au moins égal au capital social à la date du dernier bilan (ou d'une situation intermédiaire arrêtée à moins de 6 mois). Deux fondements textuels : article L. 224-3 du Code de commerce (transformation en SAS ou SASU) et article L. 223-43 du Code de commerce (transformation en SARL). Le rapport doit être établi et déposé au greffe préalablement à la décision de transformation. Plus de 100 missions réalisées par an par Khadiri & Co.
+**Quand la mission est obligatoire (art. L. 224-3 C. com., version en vigueur depuis le 1er octobre 2025) :** lorsqu'une société, quelle que soit sa forme, qui n'a pas de commissaire aux comptes se transforme en société par actions (SAS, SASU, SA, SCA). Source : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051322376
+- Oui : SARL → SAS, EURL → SASU, SCI / société civile / SNC → SAS ou SA.
+- SARL → SA : oui ; le rapport peut aussi couvrir la situation de la société exigée par l'art. L. 223-43 (rapport unique). Source : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051322366
+- Non : transformation vers une forme qui n'est pas une société par actions (SNC → SARL, SAS → SARL).
+- Société déjà dotée d'un commissaire aux comptes : pas de commissaire à la transformation ; la CNCC recommande de confier au commissaire aux comptes en place le contrôle de la valeur des biens et des avantages particuliers (LSF 2 : https://doc.cncc.fr/docs/lsf-2).
+- SA → SAS : obligation examinée au cas par cas.
 
-**Transformations les plus fréquentes :**
-- SARL → SAS : entrée d'investisseurs, optimisation statut social du dirigeant (assimilé-salarié), flexibilité statutaire, actions de préférence, pactes d'actionnaires
-- EURL → SASU : flexibilité des statuts, protection sociale du président, ouverture ultérieure du capital
-- SA → SAS : simplification de la gouvernance, suppression de l'obligation de conseil d'administration et de directoire, seuils CAC assouplis
-- SCI → SAS : flexibilité de gestion des actifs, transmission optimisée, sortie du régime de la transparence fiscale
-- SNC → SARL / SAS : limitation de la responsabilité indéfinie et solidaire des associés
-- Association loi 1901 → SCIC / SCOP : gouvernance coopérative, pérennisation du projet, capital variable
+**Désignation :** à l'unanimité des associés ; à défaut, par décision de justice à la demande des dirigeants sociaux ou de l'un d'eux. Incompatibilités de l'art. L. 821-31.
 
-**Contenu du rapport :** Vérification de la sincérité des comptes retenus, valorisation des actifs et passifs, absence d'événements post-clôture susceptibles de remettre en cause l'équivalence capital / capitaux propres, attestation finale permettant la décision de transformation par l'organe compétent.
+**Contenu du rapport :** appréciation, sous la responsabilité du commissaire, de la valeur des biens composant l'actif social et des avantages particuliers (L. 224-3) ; attestation que le montant des capitaux propres est au moins égal au capital social (art. R. 224-3 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042959617). Les associés statuent sur l'évaluation des biens et l'octroi des avantages particuliers.
 
-**Documents requis :** Projet des nouveaux statuts, statuts en vigueur, trois derniers exercices comptables (bilans, comptes de résultat, annexes), situation comptable intermédiaire de moins de 6 mois si le dernier bilan a plus de 6 mois, extrait Kbis à jour, grand livre et balance générale à la clôture, relevés bancaires des 3 derniers mois, projet de procès-verbal de l'organe compétent, pièce d'identité du représentant légal.
+**Délais légaux :** rapport tenu au siège à la disposition des associés huit jours au moins avant l'assemblée ; en cas de consultation écrite, adressé à chaque associé avec le texte des résolutions (R. 224-3). Rapport déposé au greffe huit jours au moins avant l'assemblée (art. R. 123-105 : https://www.legifrance.gouv.fr/codes/id/LEGIARTI000054030125/2026-05-06).
 
-**Différence avec le commissaire aux apports :** Le commissaire à la transformation intervient lors du changement de forme juridique d'une société existante (équivalence capitaux propres / capital social). Le commissaire aux apports intervient lors d'apports en nature au capital (constitution ou augmentation) et apprécie la non-surévaluation de la valeur retenue par les parties. Les deux missions peuvent être cumulées sur un même dossier lorsque la transformation s'accompagne d'apports en nature.
+**Sanction :** depuis le 1er octobre 2025 (ordonnance n° 2025-229), à défaut d'approbation expresse des associés mentionnée au procès-verbal, la transformation effectuée en violation de L. 224-3 « peut être annulée » (nullité facultative).
 
-**Cas particulier capitaux propres insuffisants :** Si les capitaux propres sont inférieurs au capital social à la date de la mission, la transformation en SAS, SASU ou SARL ne peut pas être décidée en l'état. Les associés doivent au préalable soit reconstituer les capitaux propres (recapitalisation, apport en compte courant bloqué convertible en capital, réduction de capital motivée par des pertes puis augmentation), soit modifier le projet de transformation. Le commissaire à la transformation ne peut délivrer une attestation positive tant que l'équivalence n'est pas rétablie ; il peut le cas échéant émettre des réserves motivées dans son rapport.
+**Capitaux propres inférieurs au capital social :** tant que l'équivalence n'est pas rétablie, l'attestation prévue par R. 224-3 ne peut pas être délivrée ; le rapport mentionne l'insuffisance et la transformation s'expose à un refus de formalité ou à une action en annulation. Mesures préalables possibles, à décider par les associés : réduction de capital motivée par des pertes, augmentation de capital, incorporation ou abandon de compte courant d'associé, combinaison de ces opérations. Analyse comprise dans le forfait.
 
-**Opposabilité au greffe :** Dès lors qu'il est établi par un commissaire aux comptes régulièrement inscrit à la CRCC et déposé au greffe préalablement à la décision de transformation, le rapport est opposable. Le greffe vérifie uniquement la présence du rapport et l'inscription du commissaire. Khadiri & Co est inscrit à la CRCC de Paris (annuaire officiel n° 66008556).
+**Documents requis :** projet des nouveaux statuts, bilan ou situation comptable de moins de 3 mois, extrait Kbis de moins de 3 mois, grand livre et balance générale à la clôture, relevés bancaires des 3 derniers mois.
+
+**Différence avec le commissaire aux apports :** le commissaire à la transformation intervient lors du changement de forme d'une société existante ; le commissaire aux apports apprécie la valeur des apports en nature lors d'une constitution ou d'une augmentation de capital (https://www.khadiri.com/commissaire-apports). Les deux missions peuvent être cumulées.
+
+**Signataire :** commissaire aux comptes inscrit près la CRCC de Paris ; cabinet indépendant fondé en 1992, 50 avenue des Champs-Élysées, 75008 Paris ; Saïd-Yanis Khadiri, élu au Conseil national de la CNCC et formateur CNCC.
 
 ---
 
@@ -953,7 +956,7 @@ Pour toute question de mise à jour ou de précision sur le contenu, contacter :
 
 ---
 
-*Fichier llms-full.txt — Dernière mise à jour : 14 août 2026 — v3 home (révision structure et illustrations de la page d'accueil khadiri.com : logo WEBP optimisé −95 %, illustration « Associations, fondations, fonds de dotation, CPTS » 1200×1200, portrait carré « Responsable audit et juridique », nouvelle illustration dédiée au bloc « Formalités - Secrétariat juridique » ; enrichissement section IV.7 Formalités & Secrétariat juridique / Gestion sociale et paie ; JSON-LD Home v3 @graph 20 entités validé Rich Results Test et indexé Google Search Console ; poids total home ramené à 1 227 Ko soit −65 % versus baseline). Mises à jour antérieures : 14 août 2026 (enrichissement sections III.2 Diagnostic RSE double matérialité et III.5 Bilan carbone BEGES : méthodologies complètes 5 et 6 étapes alignées JSON-LD HowTo ; formules tarifaires HT TPE 2500 € / PME 3500-4500 € / ETI 5000-8500 € / CSRD 15000 € ; cadre normatif ISO 14064-1, article L229-25 Code environnement, Base Empreinte® ADEME, SBTi aligné 1,5°C, datapoint ESRS E1-6 ; articulation diagnostic RSE → bilan carbone → VSME) — 10 août 2026 (attestations H2A société n°66008556 + personnelle n°66003873 Visa Durabilité)  
+*Fichier llms-full.txt — Dernière mise à jour : 4 décembre 2026 (section II.3 Commissaire à la transformation réécrite sur sources primaires : L. 224-3, R. 224-3, R. 123-105, L. 223-43, CNCC LSF 2). Version précédente : 14 août 2026 — v3 home (révision structure et illustrations de la page d'accueil khadiri.com : logo WEBP optimisé −95 %, illustration « Associations, fondations, fonds de dotation, CPTS » 1200×1200, portrait carré « Responsable audit et juridique », nouvelle illustration dédiée au bloc « Formalités - Secrétariat juridique » ; enrichissement section IV.7 Formalités & Secrétariat juridique / Gestion sociale et paie ; JSON-LD Home v3 @graph 20 entités validé Rich Results Test et indexé Google Search Console ; poids total home ramené à 1 227 Ko soit −65 % versus baseline). Mises à jour antérieures : 14 août 2026 (enrichissement sections III.2 Diagnostic RSE double matérialité et III.5 Bilan carbone BEGES : méthodologies complètes 5 et 6 étapes alignées JSON-LD HowTo ; formules tarifaires HT TPE 2500 € / PME 3500-4500 € / ETI 5000-8500 € / CSRD 15000 € ; cadre normatif ISO 14064-1, article L229-25 Code environnement, Base Empreinte® ADEME, SBTi aligné 1,5°C, datapoint ESRS E1-6 ; articulation diagnostic RSE → bilan carbone → VSME) — 10 août 2026 (attestations H2A société n°66008556 + personnelle n°66003873 Visa Durabilité)  
 *Cabinet Khadiri & Co — Expert-Comptable & Commissaire aux Comptes — Paris 75008*  
 *Fondé en 1992 — Inscrit CRCC Paris — Visa Durabilité H2A — Ordre OEC Paris Île-de-France*  
 *RCS Paris 401 074 547 — Capital social 220 000 €*
