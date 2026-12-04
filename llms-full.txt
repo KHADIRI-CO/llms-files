@@ -71,18 +71,21 @@
 
 ### II.1 Commissaire aux Comptes — Audit légal annuel
 
-**Page :** https://www.khadiri.com/commissaire-comptes  
-**Tarifs :** SAS/SASU dès 1 500 € HT ; Holding dès 1 500 € HT ; SA dès 2 000 € HT ; Associations : selon volume de subventions. Simulateur honoraires CNCC 2026 disponible en ligne.
+**Page :** https://www.khadiri.com/commissaire-comptes (mise à jour le 04/12/2026)  
+**Tarifs :** SAS/SASU dès 1 500 € HT ; Holding dès 1 500 € HT ; SA dès 2 000 € HT ; Associations : selon volume de subventions. Simulateur d'honoraires en ligne (estimation indicative), rappel sous 2 h. Barème indicatif d'heures : art. D. 821-188 C. com.
 
-**Seuils de nomination obligatoire 2026 (décret 2024-152) :**
-- Sociétés commerciales : dépassement de 2 critères sur 3 à la clôture → CA > 10 M€ HT, bilan > 5 M€, effectif moyen > 50 salariés. Ne pas confondre le déclenchement avec les règles de non-renouvellement au terme du mandat.
-- Petits groupes : ensemble formé par la tête et les sociétés contrôlées, 2 critères sur 3 parmi bilan cumulé > 5 M€, CA HT cumulé > 10 M€, effectif moyen cumulé > 50 salariés (art. L. 821-43 C. com.). Pour les sociétés contrôlées concernées, test individuel : bilan > 2,5 M€, CA HT > 5 M€, effectif moyen > 25 salariés. Distinguer ce dispositif de la publication de comptes consolidés.
-- Associations & secteur non-profit : subventions publiques > 153 000 € ou appel à la générosité publique
-- Organismes de formation : perception de fonds de formation professionnelle ou alternance
+**Seuils de nomination obligatoire (décret n° 2024-152, exercices ouverts à compter du 1er janvier 2024) :**
+- SA, SAS, SARL, SNC : dépassement, à la clôture d'un exercice, de 2 critères sur 3 → bilan > 5 M€, CA HT > 10 M€, effectif moyen > 50 salariés (art. L. 225-218, L. 227-9-1, L. 223-35, L. 221-9 et D. 221-5 C. com.). Un seul exercice suffit ; fin de l'obligation si les seuils ne sont pas dépassés pendant les deux exercices précédant l'expiration du mandat (art. D. 221-5, al. 2).
+- Petits groupes : ensemble formé par la tête et les sociétés contrôlées, 2 critères sur 3 parmi bilan cumulé > 5 M€, CA HT cumulé > 10 M€, effectif moyen cumulé > 50 salariés (art. L. 821-43 et D. 821-171 C. com.), sauf si la tête est elle-même contrôlée par une entité dotée d'un CAC. Sociétés contrôlées : bilan > 2,5 M€, CA HT > 5 M€, effectif moyen > 25 salariés (art. D. 821-172).
+- Associations : subventions publiques en numéraire > 153 000 € (art. L. 612-4 et D. 612-5 C. com.) ou dons ouvrant droit à avantage fiscal > 153 000 € (loi n° 87-571, art. 4-1).
+- Organismes de formation : voir la page dédiée https://www.khadiri.com/organisme-formation
+- Sanction du défaut de désignation : deux ans d'emprisonnement et 30 000 € d'amende (art. L. 821-6 C. com.).
 
 **Types de mandat :**
-- Mandat classique : 6 exercices (renouvelable)
-- Mandat de trois exercices : faculté prévue dans les cas légaux applicables, notamment au titre de l’article L. 821-57 ; vérifier l’éligibilité avant nomination. NEP 911 : mission de trois exercices ; NEP 912 : mission de six exercices dans les petites entreprises. Ne pas présenter ces deux normes comme deux variantes d’un mandat de trois ans.
+- Mandat de six exercices (art. L. 821-44 C. com.)
+- Mandat limité à trois exercices en cas de désignation volontaire ou au titre des petits groupes (art. L. 821-46 C. com.) ; désignation pour trois exercices à la demande d'associés représentant au moins le tiers du capital (art. L. 223-35, L. 227-9-1). NEP 911 : mission de trois exercices ; NEP 912 : mission de six exercices dans les petites entreprises.
+
+**FAQ visible (12 questions) :** nomination obligatoire, fin de l'obligation, holding et petits groupes, durée du mandat, honoraires, sanction de l'oubli, associations, startups et levée de fonds, procédure d'alerte, comptes consolidés, analyse du FEC, certification des informations de durabilité.
 
 **Méthodologie d'audit 100 % digitalisée (3 phases) :**
 1. Planification : prise de connaissance, évaluation des risques, identification des enjeux sectoriels
@@ -90,7 +93,7 @@
 3. Rapport de certification : synthèse, émission des rapports à présenter en Assemblée Générale
 
 **Technologies utilisées :**
-- Analyse FEC par IA : contrôle 100 % des transactions (vs échantillon statistique en audit traditionnel) ; détection anomalies d'imputation, doublons, ruptures de séquence, flux anormaux
+- Analyse du FEC assistée par IA : analyse de l'ensemble des écritures pour orienter les contrôles (écritures inhabituelles, doublons, ruptures de séquence, opérations hors période), en complément des procédures prévues par les NEP
 - Espace client sécurisé (dépôt et conservation des pièces)
 - Visioconférence pour les revues de contrôle interne
 - Signature électronique certifiée pour tous les rapports et lettres d'affirmation
@@ -100,13 +103,13 @@
 - PME & ETI : certification comptes annuels et consolidés
 - SA & Holdings : consolidation, relations actionnaires, gouvernance
 - Startups & Scale-ups : préparation levées de fonds Séries A, B ; structuration financière
-- Associations & ESS : transparence financière, subventions, appel à la générosité publique
+- Associations & ESS : transparence financière, subventions, dons
 - Organismes de formation (OF) : Bilan Pédagogique et Financier (BPF), Qualiopi, DREETS/OPCO
 - Immobilier : SCI, promoteurs, marchands de biens, portefeuilles multi-actifs
 - Secteur non lucratif : associations loi 1901, fondations (FRUP, fondation d'entreprise), fonds de dotation, CPTS, centres de santé, EHPAD, ESAT
 
-**Procédure d'alerte (art. L234-1 C.com.) :**  
-Dès détection de faits compromettant la continuité d'exploitation : demande d'explication au dirigeant → rapport spécial au conseil ou à l'AG → information du Président du Tribunal de Commerce → rapport au Procureur si nécessaire. Khadiri & Co adopte une approche préventive avec tableaux de bord de détection précoce.
+**Procédure d'alerte (art. L. 234-1 C. com., SA) :**  
+Faits de nature à compromettre la continuité de l'exploitation : information du président → à défaut de réponse sous 15 jours ou si elle est insuffisante, demande de délibération du conseil (copie au président du tribunal de commerce) → rapport spécial à l'assemblée générale → information du président du tribunal de commerce si la continuité demeure compromise.
 
 **Audit de comptes consolidés :**  
 Retraitements d'élimination intra-groupe, écarts d'acquisition (goodwill), impôts différés, méthodes d'intégration (globale, proportionnelle, mise en équivalence). Compétence sur filiales sous référentiels étrangers (US GAAP, IFRS allégées).
