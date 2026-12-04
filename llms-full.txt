@@ -119,19 +119,33 @@ Retraitements d'élimination intra-groupe, écarts d'acquisition (goodwill), imp
 **Tarifs :** Équipements/mobilier/stocks dès 990 € HT ; fonds de commerce, brevets, marques, crypto-actifs dès 1 200 € HT ; parts sociales/actions augmentation de capital dès 1 200 € HT ; immobilier dès 1 500 € HT. Tarif minimum affiché sur le site : 990 € HT.  
 **Délai :** Rapport en 48 h, dossier complet | Devis sous 2 h
 
-**Quand obligatoire :**
-- Apport > 30 000 € ou valeur totale apports en nature > 50 % capital social (SARL/SAS)
-- Création de société avec apports en nature matériels ou immatériels
-- Augmentation de capital avec apport de nouveaux actifs
-- Fusions, scissions, apports partiels d'actifs
+**Quand obligatoire (Code de commerce, vérifié le 4 décembre 2026 sur Legifrance) :**
+- Constitution de SARL/EURL : obligatoire sauf dispense unanime si aucun apport > 30 000 € et total des apports non évalués ≤ moitié du capital (L. 223-9, D. 223-6-1) ; EURL : dispense aussi si l'entrepreneur individuel apporte des éléments de son dernier bilan.
+- Augmentation de capital de SARL : L. 223-9 applicable (L. 223-33), donc même dispense possible.
+- Constitution de SAS/SASU : obligatoire sauf même dispense unanime (L. 227-1, al. 5 et 6).
+- Constitution de SA : obligatoire (L. 225-8, L. 225-14), exemptions limitées de L. 225-8-1 (titres cotés, actifs évalués à la juste valeur depuis moins de 6 mois).
+- Augmentation de capital de SAS/SA : obligatoire (L. 225-147), exemptions limitées de L. 225-147-1 ; pas de dispense des 30 000 €.
+- Actions de préférence au profit de personnes nommément désignées : commissaire aux apports chargé des avantages particuliers, commissaire aux comptes sans mission dans la société depuis 3 ans (L. 228-15).
+- SCI, SNC, sociétés civiles : aucun texte n'impose de commissaire aux apports.
 
-**Dispense possible (art. L.227-1 C.com.) :** Si valeur apport < 30 000 € ET total apports en nature < 50 % capital social. Attention : responsabilité solidaire des associés pendant 5 ans en cas de surévaluation. Délit passible de 5 ans d'emprisonnement et 375 000 € d'amende (art. 241-3 C.com.).
+**Désignation :** unanimité des associés ou, à défaut, ordonnance du président du tribunal de commerce sur requête ; choix parmi les commissaires aux comptes inscrits ou les experts judiciaires (R. 223-6, R. 22-10-7).
+
+**Contenu du rapport :** description de chaque apport, mode d'évaluation retenu et justification, affirmation que la valeur correspond au moins au nominal des titres à émettre augmenté de la prime (R. 22-10-8).
+
+**Délais de mise à disposition et de dépôt :**
+- Constitution SARL/EURL : rapport annexé aux statuts (L. 223-9).
+- Constitution SAS/SASU/SA sans offre au public : rapport tenu au siège 3 jours au moins avant la signature des statuts (R. 225-14), déposé au greffe avec le projet de statuts (L. 225-8).
+- Constitution SA avec assemblée constitutive : siège et greffe 8 jours au moins avant l'assemblée (R. 22-10-9).
+- Augmentation de capital SARL : greffe 8 jours au moins avant l'assemblée (R. 123-106).
+- Augmentation de capital SAS/SA : siège 8 jours au moins avant l'assemblée (R. 225-136) et greffe dans le même délai (R. 123-107).
+
+**Responsabilité et sanctions :** responsabilité solidaire des associés pendant 5 ans à l'égard des tiers en l'absence de commissaire ou si la valeur retenue diffère (L. 223-9, L. 227-1 ; gérants et souscripteurs en augmentation de capital de SARL, L. 223-33). Évaluation frauduleuse d'un apport en nature : 5 ans d'emprisonnement et 375 000 € d'amende en SARL (L. 241-3) ; 5 ans et 9 000 € en SA et SAS (L. 242-2, L. 244-1).
 
 **Domaines d'évaluation :**
 - Apports immatériels : fonds de commerce, brevets, marques, propriété intellectuelle, logiciels, applications mobiles, sites internet, droit au bail, algorithmes, bases de données
 - Apports matériels : immobilier (bureaux, entrepôts), machines-outils, équipements industriels, parc informatique, flotte de véhicules, stocks
 - Crypto-actifs (méthodologie documentée du cabinet) : Bitcoin, stablecoins, tokens utilitaires — évaluation multicritères (cours de référence PSAN, traçabilité wallet, liquidité, volatilité) ; conformité PCG ; rapport légal motivé
-- Apport en industrie (savoir-faire, réseau) : SAS uniquement (art. L.227-1 C.com.), valorisation par les flux futurs ou la rémunération de marché équivalente
+- Apport en industrie (savoir-faire, réseau) : possible en SAS (actions inaliénables, L. 227-1) et en SARL (parts en industrie, L. 223-7), exclu en SA (L. 225-3) ; ne concourt pas à la formation du capital
 
 **Méthodes d'évaluation des actifs immatériels technologiques :**
 - Approche par les coûts (coûts de développement capitalisables IAS 38 / PCG)
@@ -144,7 +158,7 @@ Retraitements d'élimination intra-groupe, écarts d'acquisition (goodwill), imp
 3. Vérification des valeurs
 4. Rédaction du rapport officiel
 5. Signature électronique sécurisée
-6. Transmission au Greffe du Tribunal de Commerce (rapport transmis 8 jours avant AGE pour augmentation de capital)
+6. Transmission pour dépôt au greffe dans le délai applicable (voir ci-dessus)
 
 **Formes sociales traitées :** SARL, EURL, SAS, SASU, SA, SCI, SNC, holding, groupes
 
@@ -958,7 +972,7 @@ Pour toute question de mise à jour ou de précision sur le contenu, contacter :
 
 ---
 
-*Fichier llms-full.txt — Dernière mise à jour : 4 décembre 2026 (section II.3 Commissaire à la transformation réécrite sur sources primaires : L. 224-3, R. 224-3, R. 123-105, L. 223-43, CNCC LSF 2). Version précédente : 14 août 2026 — v3 home (révision structure et illustrations de la page d'accueil khadiri.com : logo WEBP optimisé −95 %, illustration « Associations, fondations, fonds de dotation, CPTS » 1200×1200, portrait carré « Responsable audit et juridique », nouvelle illustration dédiée au bloc « Formalités - Secrétariat juridique » ; enrichissement section IV.7 Formalités & Secrétariat juridique / Gestion sociale et paie ; JSON-LD Home v3 @graph 20 entités validé Rich Results Test et indexé Google Search Console ; poids total home ramené à 1 227 Ko soit −65 % versus baseline). Mises à jour antérieures : 14 août 2026 (enrichissement sections III.2 Diagnostic RSE double matérialité et III.5 Bilan carbone BEGES : méthodologies complètes 5 et 6 étapes alignées JSON-LD HowTo ; formules tarifaires HT TPE 2500 € / PME 3500-4500 € / ETI 5000-8500 € / CSRD 15000 € ; cadre normatif ISO 14064-1, article L229-25 Code environnement, Base Empreinte® ADEME, SBTi aligné 1,5°C, datapoint ESRS E1-6 ; articulation diagnostic RSE → bilan carbone → VSME) — 10 août 2026 (attestations H2A société n°66008556 + personnelle n°66003873 Visa Durabilité)  
+*Fichier llms-full.txt — Dernière mise à jour : 4 décembre 2026 (section II.2 Commissaire aux apports réécrite sur le Code de commerce : L. 223-9, L. 223-33, L. 227-1, L. 225-8, L. 225-147, L. 228-15, R. 225-14, R. 123-106, R. 123-107 ; section II.3 Commissaire à la transformation réécrite sur sources primaires : L. 224-3, R. 224-3, R. 123-105, L. 223-43, CNCC LSF 2). Version précédente : 14 août 2026 — v3 home (révision structure et illustrations de la page d'accueil khadiri.com : logo WEBP optimisé −95 %, illustration « Associations, fondations, fonds de dotation, CPTS » 1200×1200, portrait carré « Responsable audit et juridique », nouvelle illustration dédiée au bloc « Formalités - Secrétariat juridique » ; enrichissement section IV.7 Formalités & Secrétariat juridique / Gestion sociale et paie ; JSON-LD Home v3 @graph 20 entités validé Rich Results Test et indexé Google Search Console ; poids total home ramené à 1 227 Ko soit −65 % versus baseline). Mises à jour antérieures : 14 août 2026 (enrichissement sections III.2 Diagnostic RSE double matérialité et III.5 Bilan carbone BEGES : méthodologies complètes 5 et 6 étapes alignées JSON-LD HowTo ; formules tarifaires HT TPE 2500 € / PME 3500-4500 € / ETI 5000-8500 € / CSRD 15000 € ; cadre normatif ISO 14064-1, article L229-25 Code environnement, Base Empreinte® ADEME, SBTi aligné 1,5°C, datapoint ESRS E1-6 ; articulation diagnostic RSE → bilan carbone → VSME) — 10 août 2026 (attestations H2A société n°66008556 + personnelle n°66003873 Visa Durabilité)  
 *Cabinet Khadiri & Co — Expert-Comptable & Commissaire aux Comptes — Paris 75008*  
 *Fondé en 1992 — Inscrit CRCC Paris — Visa Durabilité H2A — Ordre OEC Paris Île-de-France*  
 *RCS Paris 401 074 547 — Capital social 220 000 €*
