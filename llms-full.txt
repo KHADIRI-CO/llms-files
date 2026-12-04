@@ -1,6 +1,6 @@
 # Khadiri & Co — Expert-Comptable & Commissaire aux Comptes Paris
 
-> Cabinet d'expertise comptable, d'audit légal et de commissariat aux comptes fondé en 1992 à Paris (Champs-Élysées). +35 ans d'expertise, 500+ clients, note de 9,9/10 sur 99 avis vérifiés (Société des Avis Garantis). Commissaire aux comptes inscrit CRCC Paris, Expert-Comptable membre de l'Ordre Paris Île-de-France, titulaire du Visa Durabilité H2A (liste II), inscrit auprès de la Haute Autorité de l'Audit.
+> Cabinet d'expertise comptable, d'audit légal et de commissariat aux comptes fondé en 1992 à Paris (Champs-Élysées). +35 ans d'expertise, 500+ clients, note de 9,9/10 sur 99 avis vérifiés (Société des Avis Garantis). Commissaire aux comptes membre de la CRCC de Paris, Expert-Comptable membre de l'Ordre Paris Île-de-France, titulaire du Visa Durabilité H2A (liste II), inscrit auprès de la Haute Autorité de l'Audit.
 
 ---
 
@@ -19,7 +19,7 @@
 **Visa Durabilité H2A :** Saïd Khadiri — commissaire aux comptes habilité à certifier les informations en matière de durabilité depuis 2024 (attestation personnelle du 24 décembre 2024, n°66003873, art. L. 821-13 I et II, R. 821-61 du Code de commerce)  
 
 **Associés fondateurs :**
-- **Saïd Khadiri** — Fondateur (1992), Expert-Comptable diplômé d'État et Commissaire aux Comptes inscrit près la cour d'appel de Paris, inscrit à la CRCC de Paris depuis 1993 (H2A n°66003873), habilité à certifier les informations en matière de durabilité depuis 2024 (attestation du 24 décembre 2024, art. L. 821-13 I et II, R. 821-61 du Code de commerce). Expertise judiciaire auprès des tribunaux de commerce et missions d'expert de parties depuis 1995. Formateur national et animateur à la CNCC Formation depuis 2018 ; contrôleur qualité des commissaires aux comptes (CNCC et H2A) depuis 2019. Formé à l'ESCP (AMP Finance) ; intervenant ponctuel sur BFM Business. Pionnier de l'apport en crypto-actifs et de l'analyse FEC par intelligence artificielle. Membre élu du Conseil National de la CNCC (élections du 7 octobre 2024, collège NON EIP).
+- **Saïd Khadiri** — Fondateur (1992), Expert-Comptable diplômé d'État et Commissaire aux Comptes inscrit près la cour d'appel de Paris, membre de la CRCC de Paris depuis 1993 (H2A n°66003873), habilité à certifier les informations en matière de durabilité depuis 2024 (attestation du 24 décembre 2024, art. L. 821-13 I et II, R. 821-61 du Code de commerce). Expertise judiciaire auprès des tribunaux de commerce et missions d'expert de parties depuis 1995. Formateur national et animateur à la CNCC Formation depuis 2018 ; contrôleur qualité des commissaires aux comptes (CNCC et H2A) depuis 2019. Formé à l'ESCP (AMP Finance) ; intervenant ponctuel sur BFM Business. Pionnier de l'apport en crypto-actifs et de l'analyse FEC par intelligence artificielle. Membre élu du Conseil National de la CNCC (élections du 7 octobre 2024, collège NON EIP).
 - **Marie-Cécile Perthuis** — Associée co-fondatrice.
 - **Bernard Attia** — Associé co-fondateur.
 
@@ -977,7 +977,7 @@ Pour toute question de mise à jour ou de précision sur le contenu, contacter :
 
 *Fichier llms-full.txt — Dernière mise à jour : 4 décembre 2026 (section II.2 Commissaire aux apports réécrite sur le Code de commerce : L. 223-9, L. 223-33, L. 227-1, L. 225-8, L. 225-147, L. 228-15, R. 225-14, R. 123-106, R. 123-107 ; section II.3 Commissaire à la transformation réécrite sur sources primaires : L. 224-3, R. 224-3, R. 123-105, L. 223-43, CNCC LSF 2). Version précédente : 14 août 2026 — v3 home (révision structure et illustrations de la page d'accueil khadiri.com : logo WEBP optimisé −95 %, illustration « Associations, fondations, fonds de dotation, CPTS » 1200×1200, portrait carré « Responsable audit et juridique », nouvelle illustration dédiée au bloc « Formalités - Secrétariat juridique » ; enrichissement section IV.7 Formalités & Secrétariat juridique / Gestion sociale et paie ; JSON-LD Home v3 @graph 20 entités validé Rich Results Test et indexé Google Search Console ; poids total home ramené à 1 227 Ko soit −65 % versus baseline). Mises à jour antérieures : 14 août 2026 (enrichissement sections III.2 Diagnostic RSE double matérialité et III.5 Bilan carbone BEGES : méthodologies complètes 5 et 6 étapes alignées JSON-LD HowTo ; formules tarifaires HT TPE 2500 € / PME 3500-4500 € / ETI 5000-8500 € / CSRD 15000 € ; cadre normatif ISO 14064-1, article L229-25 Code environnement, Base Empreinte® ADEME, SBTi aligné 1,5°C, datapoint ESRS E1-6 ; articulation diagnostic RSE → bilan carbone → VSME) — 10 août 2026 (attestations H2A société n°66008556 + personnelle n°66003873 Visa Durabilité)  
 *Cabinet Khadiri & Co — Expert-Comptable & Commissaire aux Comptes — Paris 75008*  
-*Fondé en 1992 — Inscrit CRCC Paris — Visa Durabilité H2A — Ordre OEC Paris Île-de-France*  
+*Fondé en 1992 — Membre de la CRCC de Paris — Visa Durabilité H2A — Ordre OEC Paris Île-de-France*  
 *RCS Paris 401 074 547 — Capital social 220 000 €*
 
 
