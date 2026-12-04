@@ -248,24 +248,20 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 
 **Page :** https://www.khadiri.com/commissaire-comptes-association
 
-**Enjeu stratégique :** de très nombreuses associations et structures non lucratives méconnaissent leur obligation légale de désigner un commissaire aux comptes. Cette page centralise les deux régimes de nomination et propose un simulateur d'honoraires en ligne pour lever la barrière à l'entrée.
+**Mise à jour :** 4 décembre 2026 (seuils vérifiés sur Legifrance, FAQ de 12 questions).
 
-**Deux régimes de nomination :**
+**Cas de nomination obligatoire d'un commissaire aux comptes :**
+- Subventions publiques en numéraire > 153 000 € dans l'année (art. L. 612-4 et D. 612-5 C. com.)
+- Dons ouvrant droit à un avantage fiscal pour les donateurs > 153 000 € : publicité et certification des comptes (loi n° 87-571, art. 4-1)
+- Activité économique : dépassement de 2 des 3 seuils de l'art. R. 612-1 C. com. — 50 salariés, 3,1 M€ de CA HT ou de ressources, 1,55 M€ de total de bilan (art. L. 612-1)
+- Fondations d'entreprise : nomination systématique (loi n° 87-571, art. 19-9)
+- Fonds de dotation : ressources totales > 10 000 € en fin d'exercice (loi n° 2008-776, art. 140, VI)
+- Associations cultuelles : certification dans les cas prévus par l'art. 21 de la loi du 9 décembre 1905
+- Organismes de formation : seuils particuliers de l'art. R. 6352-19 C. trav. (voir II.8)
+- FRUP : obligation résultant en pratique des statuts et des seuils généraux
+- CPTS constituées en association : règles des associations, notamment le seuil de 153 000 € de subventions publiques (dont ARS)
 
-**(1) Régime commun — seuil 153 000 € (loi n° 91-772 du 7 août 1991, art. L. 612-4 C. com.) :**
-- Associations recevant plus de 153 000 € de subventions publiques annuelles
-- Associations recevant plus de 153 000 € de dons ouvrant droit à réduction d'impôt (art. 200 CGI particuliers, art. 238 bis CGI entreprises)
-- Associations exerçant une activité économique dépassant les seuils PACTE (art. D. 221-5 C. com.)
-- Obligation de publier les comptes annuels
-
-**(2) Régime spécifique — obligation systématique quel que soit le niveau de ressources :**
-- Fondations reconnues d'utilité publique (FRUP) : art. 20 loi n° 87-571 du 23 juillet 1987
-- Fondations d'entreprise : loi n° 90-559 du 4 juillet 1990
-- Fonds de dotation : loi n° 2008-776 du 4 août 2008 art. 140, dès 10 000 € de ressources annuelles
-- Associations cultuelles (loi de 1905) et associations sportives soumises à agrément
-- CPTS et structures percevant des financements ACI (Accords Conventionnels Interprofessionnels) via l'ARS
-
-**Nomination volontaire (art. L. 821-40 C. com. par analogie) :** fortement recommandée pour associations et fondations en croissance afin de rassurer financeurs publics, banques, tutelles, mécènes ; anticiper le franchissement des seuils ; sécuriser une demande de reconnaissance d'utilité publique ; préparer une fusion ou reprise.
+**Durée du mandat :** six exercices (art. L. 821-44 C. com.) ; trois exercices possibles en cas de nomination volontaire (art. L. 821-46). Sanction du défaut de désignation : deux ans d'emprisonnement et 30 000 € d'amende (art. L. 821-6).
 
 **5 formes juridiques cibles :**
 - Associations loi 1901 (et loi 1908 Alsace-Moselle)
@@ -293,7 +289,7 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 
 **Audit assisté par IA (différenciateur cabinet) :**
 - Analyse exhaustive du Fichier des Écritures Comptables (FEC)
-- Tests substantifs automatisés sur 100 % des écritures liées aux dons et subventions (au lieu d'échantillonnages)
+- Analyse de l'ensemble des écritures liées aux dons et subventions pour orienter les contrôles, en complément des procédures prévues par les NEP
 - Contrôle de cohérence entre reçus fiscaux émis et crédits bancaires
 - Rapprochement automatique du CER avec les mouvements de fonds dédiés
 - Détection d'anomalies (doubles imputations, sectorisation défaillante)
@@ -301,7 +297,7 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 **Simulateur d'honoraires en ligne (3 étapes, < 2 minutes) :**
 1. Choix de la forme juridique
 2. Saisie des paramètres financiers (ressources annuelles, subventions publiques, nombre de financeurs, appel public à la générosité, activité lucrative accessoire)
-3. Fourchette d'honoraires alignée sur le barème indicatif CNCC
+3. Fourchette d'honoraires établie à partir du barème indicatif d'heures du Code de commerce (art. D. 821-188)
 
 **Grille tarifaire indicative (par exercice, HT) :**
 - Petite association / fonds de dotation en démarrage (ressources < 300 k€) : dès **1 500 € HT**
@@ -310,7 +306,7 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 - CPTS, centre de santé, EHPAD associatif (financements ARS) : dès **6 500 € HT** (accords ACI, ARS)
 - Grande association / groupe non lucratif consolidé (ressources > 5 M€) : dès **12 000 € HT**
 
-**Délais :** Devis ferme sous 2 heures après simulateur, rapport livrable sous 48 heures.
+**Délais :** proposition d'honoraires sous 2 heures après simulation.
 
 **Mots-clés associés :** commissaire aux comptes association loi 1901, CAC fondation d'utilité publique, audit fonds de dotation, CAC CPTS ARS, seuil 153 000 euros subventions publiques, règlement ANC 2018-06, Compte d'Emploi des Ressources CER, reçus fiscaux CERFA 11580 mission CAC, sectorisation fiscale association art 261-7 CGI, nomination volontaire CAC association, appel à la générosité publique loi 91-772, audit assisté IA association.
 
@@ -331,23 +327,21 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 
 ### II.8 Commissaire aux Comptes — Organismes de Formation (Qualiopi, OPCO, CPF)
 
-**Page :** https://www.khadiri.com/organisme-formation
+**Page :** https://www.khadiri.com/organisme-formation (mise à jour le 4 décembre 2026, FAQ de 10 questions)
 
-**Seuils de nomination obligatoire (2 des 3 critères) :**
-- Total de bilan ≥ 230 000 €
-- Chiffre d'affaires ou ressources HT ≥ 153 000 €
-- Effectif moyen ≥ 3 salariés en CDI
+**Seuils de nomination obligatoire (art. R. 6352-19 C. trav., seuils particuliers prévus par l'art. L. 6352-8) :** un dispensateur de formation de droit privé désigne au moins un commissaire aux comptes et un suppléant lorsqu'il dépasse, à la fin de l'année civile ou à la clôture de l'exercice, 2 des 3 seuils suivants :
+- 3 salariés
+- 153 000 € HT de chiffre d'affaires ou de ressources
+- 230 000 € de total de bilan
+Ces seuils s'appliquent quelle que soit la forme (association, SAS, SARL) et sont bien plus bas que ceux des sociétés commerciales.
 
-**Missions spécifiques :**
-- Certification des comptes selon le Code du commerce
-- Contrôle de conformité du Bilan Pédagogique et Financier (BPF) selon le Code du travail
-- Sécurisation des financements OPCO et Caisse des Dépôts (CPF)
-- Maintien de la certification Qualiopi et éligibilité aux fonds mutualisés
-- Lutte anti-fraude : détournement OPCO, prestations fictives, usurpation d'identité de stagiaires
-- Audit de la conformité des financements France Travail, Agefiph, Fiphfp, subventions régionales
-- Fiabilisation des parcours CPF pour prévenir les risques de blocage par la Caisse des Dépôts
+**Obligations liées :** comptes annuels (art. L. 6352-6 C. trav.), suivi séparé formation continue / apprentissage (art. L. 6352-7), bilan pédagogique et financier annuel (art. L. 6352-11). Mandat de six exercices (art. L. 821-44 C. com.). Sanction du défaut de désignation : art. L. 821-6 C. com.
 
-**Démarche :** Audit blanc en conditions réelles, plan d'actions correctives, constitution du dossier de preuves par indicateur, renforcement de la veille réglementaire.
+**Missions :**
+- Certification des comptes selon les normes d'exercice professionnel, cohérence du BPF avec les comptes
+- Revue des financements OPCO, Caisse des dépôts (CPF), France Travail, Agefiph, régions
+- Prévention de la fraude : prestations fictives, détournement de fonds, usurpation d'identité de stagiaires
+- Accompagnement Qualiopi réservé aux organismes dont le cabinet ne certifie pas les comptes (pas de cumul conseil / certification)
 
 ---
 
