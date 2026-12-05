@@ -732,16 +732,19 @@ Ces seuils s'appliquent quelle que soit la forme (association, SAS, SARL) et son
 
 ---
 
-### IV.5 Conseil en Management & Pilotage de Gestion
+### IV.5 Conseil de direction — rompre l'isolement du dirigeant
 
-**Page :** https://www.khadiri.com/conseil-management
+**Page :** https://www.khadiri.com/conseil-management (refonte du 5 décembre 2026, FAQ de 10 questions)
 
-**Outils :**
-- Tableaux de bord personnalisés (KPI par activité)
-- Suivi budgétaire et analyse des écarts budget/réel
-- Pilotage de trésorerie prévisionnelle
-- Reportings mensuels commentés avec le dirigeant
-- Simulateurs IS et projection dividendes vs rémunération (RCA)
+**Offre :** forfait mensuel de 500 € HT (100 € HT de l'heure) comprenant 5 heures d'utilisation d'un expert-comptable, réponses écrites comprises ; heures non utilisées non reportées ; dépassement reporté sur le mois suivant, cumul sur deux mois au plus, au-delà sur devis ; engagement d'un an ferme, renouvelable par tacite reconduction, non-renouvellement demandé en ligne à tout moment, y compris la veille de l'échéance ; lettre de mission écrite (décret n° 2012-432, art. 151). Réponse sous 2 h. Secret professionnel (ordonnance n° 45-2138, art. 21 ; art. 226-13 C. pén.).
+
+**Méthode :** bilan de santé, ordonnance (plan d'action écrit, trois priorités chiffrées), consultations mensuelles, urgences sous 2 h, suivi mensuel des indicateurs (MyUnisoft).
+
+**Neuf domaines :** financement ; business plan et modèle économique ; croissance externe (cible, valorisation, financement, audit d'acquisition) ; fiscalité et social (rémunération ou dividendes, holding, crédits d'impôt, épargne salariale) ; audit et missions d'assurance (attestations, audit contractuel, avec règles d'indépendance) ; durabilité (premier rapport VSME, questionnaires ESG, sans cumul avec la certification pour une même entité) ; crises financières (plan de trésorerie à 13 semaines, conciliation art. L. 611-4 C. com., plan de restructuration) ; accompagnement aux rendez-vous importants (banque, investisseurs, cédant, associés) ; décisions du quotidien. Missions lourdes sur devis distinct. Pas de conseil à une entité dont le cabinet certifie les comptes.
+
+**Outil :** « Bilan dirigeant en 3 minutes » (12 questions, six thèmes, trois priorités, proposition d'utilisation des 5 heures sur trois mois ; aucune donnée enregistrée).
+
+**Également sur la page :** parcours de levée de fonds (business plan et pitch deck, modélisation financière, valorisation pré-money, data room, lettre d'intention et pacte), évaluation d'entreprise (ANR, DCF, multiples d'EBITDA).
 
 ---
 
