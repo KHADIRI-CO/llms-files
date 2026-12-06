@@ -294,10 +294,7 @@ Le commissaire aux apports évalue les actifs apportés ; le commissaire à la f
 - Rapprochement automatique du CER avec les mouvements de fonds dédiés
 - Détection d'anomalies (doubles imputations, sectorisation défaillante)
 
-**Simulateur d'honoraires en ligne (3 étapes, < 2 minutes) :**
-1. Choix de la forme juridique
-2. Saisie des paramètres financiers (ressources annuelles, subventions publiques, nombre de financeurs, appel public à la générosité, activité lucrative accessoire)
-3. Fourchette d'honoraires établie à partir du barème indicatif d'heures du Code de commerce (art. D. 821-188)
+**Outil en ligne « Votre association doit-elle nommer un commissaire aux comptes ? » :** vérification des principaux cas d'obligation — subventions publiques ou dons défiscalisables supérieurs à 153 000 € (art. L. 612-4 C. com. ; loi n° 87-571, art. 4-1), activité économique au-delà de 2 des 3 seuils de l'art. R. 612-1 (50 salariés, 3,1 M€, 1,55 M€), émission d'obligations. Honoraires : le barème d'heures des art. D. 821-188 et D. 821-189 ne s'applique pas aux associations et fondations ; ils sont fixés d'un commun accord selon l'importance effective du travail (art. R. 821-194 C. com., https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048876380). Proposition d'honoraires sous 2 h.
 
 **Grille tarifaire indicative (par exercice, HT) :**
 - Petite association / fonds de dotation en démarrage (ressources < 300 k€) : dès **1 500 € HT**
