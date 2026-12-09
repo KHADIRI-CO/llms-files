@@ -599,6 +599,23 @@ Ces seuils s'appliquent quelle que soit la forme (association, SAS, SARL) et son
 
 ---
 
+### III.9 Questionnaire ESG et appel d'offres RSE — répondre à un donneur d'ordre
+
+**Page :** https://www.khadiri.com/questionnaire-esg-rse-appel-offres
+
+**Pour qui :** PME et ETI de moins de 1 000 salariés sollicitées par un client, une banque, une plateforme de notation ou un acheteur public pour leurs données ESG ou RSE.
+
+**Contenu :**
+1. Cadre : les enjeux de durabilité concernent toutes les organisations ; la brochure « Audit et durabilité » de la CNCC (mars 2026) présente le commissaire aux comptes comme tiers de confiance et cite les demandes de banques, de clients, d'agences de notation et de commandes publiques.
+2. Règles : à compter des exercices ouverts au 1er janvier 2027, un donneur d'ordre soumis à la CSRD ne peut demander que 23 points de données à une entreprise de plus de 10 salariés, et 9 à une entreprise de 10 salariés ou moins ; au-delà, le fournisseur peut refuser. Marchés publics : critère environnemental dans les consultations engagées à compter du 21 août 2026 (article R2152-7 du code de la commande publique).
+3. Attentes par secteur : BTP, transport routier, industrie et agroalimentaire.
+4. Tarifs : ceux déjà publiés sur le site (SustainDesk à partir de 390 €, 1 900 € et 3 600 € HT ; reporting VSME ; transport routier ; attestation), le prix final étant fixé dans la lettre de mission.
+5. Indépendance : préparer la réponse et vérifier les indicateurs sont deux missions distinctes ; le cabinet ne vérifie pas un rapport qu'il a préparé.
+
+**Liens utiles :** https://www.khadiri.com/sustaindesk ; https://www.khadiri.com/reporting-vsme-rse ; https://www.khadiri.com/VSME-RSE-transport-routier ; https://www.khadiri.com/blog-articles/b70288a/vsme-esrs-2026-pme
+
+**Dernière mise à jour :** 2026-12-10
+
 ## IV. PÔLE EXPERTISE COMPTABLE & CONSEIL STRATÉGIQUE
 
 ### IV.0 Expert-comptable Paris 8 — page de service
@@ -1022,3 +1039,8 @@ Adresses des pages À propos, Conseiller fiscal et Organismes de formation align
 ## Actualisation ciblée du 4 décembre 2026 (pages ad hoc et expert-comptable)
 
 Ajout de la section II.10 (commissaire aux comptes ad hoc : DPS, valeurs mobilières donnant accès au capital, acompte sur dividendes ; réduction de capital retirée des missions ad hoc, la procédure d'alerte relevant du commissaire aux comptes en fonction) et de la section IV.0 (page Expert-comptable Paris 8 et sa FAQ sourcée).
+
+
+## Actualisation ciblée du 10 décembre 2026
+
+Ajout de la section III.9 consacrée à la page https://www.khadiri.com/questionnaire-esg-rse-appel-offres (questionnaire ESG fournisseur et appel d'offres RSE) et du lien correspondant dans llms.txt.
