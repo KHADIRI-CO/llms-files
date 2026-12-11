@@ -497,34 +497,29 @@ Ces seuils s'appliquent quelle que soit la forme (association, SAS, SARL) et son
 
 ---
 
-### III.6 Attestation de Données Extra-Financières
+### III.6 Attestation sur les données extra-financières (responsabilité sociétale de l'entité)
 
 **Page :** https://www.khadiri.com/Attestation-donnees-Extra-Financieres
 
-**Définition :** L'attestation d'informations extra-financières est une mission d'assurance ponctuelle sur des indicateurs RSE sélectionnés (Environnement, Social, Gouvernance) : vérification des données sources, tests de sincérité par sondage sur factures et pièces justificatives, contrôle des méthodes de calcul, restitution orale et remise d'une attestation positive signée opposable aux banques, investisseurs, donneurs d'ordre B2B et notateurs ESG. Délivrée par un cabinet titulaire du Visa Durabilité H2A (liste II).
+**Nature :** mission volontaire décrite par la CNCC (catégorie « Attestation »). Elle s'adresse aux entités qui ne sont pas soumises à des obligations légales en matière d'enjeux sociaux et environnementaux, mais qui souhaitent s'inscrire dans une démarche de développement durable et communiquer sur des informations extra-financières auprès de leurs salariés ou futurs salariés, investisseurs, clients ou autres tiers. L'entité produit les informations ; le commissaire aux comptes vérifie leur sincérité. Une entité qui entre dans le champ de la CSRD relève de la certification des informations de durabilité (voir l'article https://www.khadiri.com/blog-articles/b71184a/certification-csrd).
 
-**Usage :** Crédibilisation des indicateurs ESG pour covenants bancaires, appels d'offres B2B et marchés publics exigeant des preuves de performance RSE, réponse aux questionnaires de notation extra-financière (EcoVadis, MSCI, Sustainalytics), anticipation VSME et préparation à la CSRD.
+**Contenu de la mission :** prise de connaissance de l'organisation et des procédures mises en place pour produire les informations (cellule dédiée, contrôle interne spécifique ou autre) ; vérification de la sincérité des informations produites ; restitution orale et écrite à l'entité. Les travaux sont ceux jugés nécessaires pour obtenir l'assurance raisonnable permettant une conclusion positive. Les procédures de l'entité peuvent s'appuyer sur des normes internationales telles que l'ISO 26000 (lignes directrices relatives à la responsabilité sociétale).
 
-**Périmètre attestable — 3 piliers ESG :**
-- **Environnemental (E)** : gestion des déchets et économie circulaire ; utilisation d'énergies propres et consommation énergétique ; émissions de gaz à effet de serre scopes 1/2/3 (articulation avec bilan carbone BEGES).
-- **Social (S)** : égalité femmes-hommes (index Pénicaud) ; politique de formation des collaborateurs ; santé, sécurité et conditions de travail.
-- **Gouvernance (G)** : lutte contre la corruption (loi Sapin II) ; relations et délais de paiement des fournisseurs ; éthique des affaires et déontologie.
+**Livrable :** attestation sous forme positive portant sur la sincérité des informations, accompagnée d'une note de recommandations sur le contrôle interne RSE.
 
-**Méthodologie en 4 étapes (48 à 72h) :**
-1. **Prise de connaissance approfondie** de l'organisation RSE et des enjeux de durabilité pour cadrer précisément le périmètre.
-2. **Analyse rigoureuse des procédures** de collecte des données extra-financières, de leur documentation et des méthodes de calcul.
-3. **Vérification de sincérité** par examen d'échantillons et vérification des factures et pièces sources sur les 3 piliers ESG.
-4. **Restitution orale et remise de l'attestation positive signée** par un commissaire aux comptes titulaire du Visa Durabilité H2A, remise aux tiers.
+**Exemple donné par la CNCC :** un fabricant de mobilier de bureau qui communique sur la collecte des déchets, l'utilisation de matériaux recyclables, la consommation d'énergies propres et l'approvisionnement local.
 
-**Tarifs :** à partir de **1 250 € HT** (petit périmètre, étapes standard), jusqu'à 5 000 € HT pour périmètres complexes multi-sites. Devis personnalisé sous 2 heures. Délai de production : 48 à 72h après réception des pièces.
+**Indicateurs usuels (périmètre fixé dans la lettre de mission) :** environnement (déchets, matériaux recyclables, énergies propres) ; social (égalité femmes-hommes, accidents du travail, formation) ; gouvernance (code de conduite, lutte contre la corruption, évaluation des fournisseurs).
 
-**Livrables :** attestation signée par un commissaire aux comptes titulaire du Visa Durabilité H2A, rapport de vérification détaillé par indicateur, matrice de traçabilité des tests, note méthodologique.
+**Indépendance :** le cabinet atteste des informations que l'entité produit ; préparation et vérification sont deux missions distinctes.
 
-**Cadre normatif :** norme d'assurance ISAE 3000, référentiel Visa Durabilité H2A Liste II, article 173 de la loi Transition énergétique, standards GRI, ISO 26000, ODD des Nations Unies.
+**Tarif :** à partir de 1 250 € HT, selon la taille et le périmètre des indicateurs ; devis sous 2 heures. Le cabinet annonce un délai de 48 à 72 heures.
 
-**Articulation avec autres missions :** Sortie opérationnelle d'un diagnostic RSE ayant identifié des indicateurs matériels ; alternative légère à un reporting VSME complet lorsqu'un donneur d'ordre ou un banquier demande une preuve ponctuelle sur quelques KPI ESG.
+**Habilitation :** Saïd-Yanis Khadiri, commissaire aux comptes inscrit sur la liste CAC durabilité de la H2A en obtenant un visa durabilité.
 
-**Dernière mise à jour :** 2026-08-14 (méthodologie 4 étapes alignée JSON-LD HowTo, tarifs 1250-5000 € HT, cadre ISAE 3000 et article 173 LTE, articulation avec autres missions durabilité).
+**Pages liées :** https://www.khadiri.com/questionnaire-esg-rse-appel-offres ; https://www.khadiri.com/sustaindesk ; https://www.khadiri.com/reporting-vsme-rse ; https://www.khadiri.com/blog-articles/b67090a/diagnostic-rse-pme ; https://www.khadiri.com/blog-articles/b67327a/norme-vsme-rse-pme ; https://www.khadiri.com/blog-articles/b71184a/certification-csrd ; https://www.khadiri.com/blog-articles/b67037a/VSME-RSE-transport
+
+**Dernière mise à jour :** 2026-12-11 (alignement sur la fiche mission de la CNCC).
 
 ---
 
@@ -1044,3 +1039,7 @@ Ajout de la section II.10 (commissaire aux comptes ad hoc : DPS, valeurs mobili�
 ## Actualisation ciblée du 10 décembre 2026
 
 Ajout de la section III.9 consacrée à la page https://www.khadiri.com/questionnaire-esg-rse-appel-offres (questionnaire ESG fournisseur et appel d'offres RSE) et du lien correspondant dans llms.txt.
+
+## Actualisation ciblée du 11 décembre 2026
+
+Mise à jour de la section III.6 (attestation sur les données extra-financières) à partir de la fiche mission de la CNCC, et du lien correspondant dans llms.txt ; ajout de renvois depuis quatre articles du blog.
