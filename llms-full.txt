@@ -1043,3 +1043,10 @@ Ajout de la section III.9 consacrée à la page https://www.khadiri.com/question
 ## Actualisation ciblée du 11 décembre 2026
 
 Mise à jour de la section III.6 (attestation sur les données extra-financières) à partir de la fiche mission de la CNCC, et du lien correspondant dans llms.txt ; ajout de renvois depuis quatre articles du blog.
+
+## NEP 600 révisée : ce qui change pour votre groupe
+URL : https://www.khadiri.com/blog-articles/b77988a/nep-600-audit-groupe
+Publié le 12 décembre 2026. NEP 600 révisée (arrêté du 29 octobre 2025, JO du 4 novembre 2025) : l'auditeur du groupe, sous la responsabilité de l'associé signataire, dirige et supervise les auditeurs des composants. Champ (comptes consolidés, combinés, agrégés), composants, seuil de planification inférieur à celui du groupe, accès aux informations, périmètre à la charge de la direction, échanges avec la gouvernance, attentes du contrôle H2A, FAQ. Khadiri & Co intervient comme auditeur du groupe (industrie, services, secteur non marchand avec agrégation, consolidation).
+
+### Actualisation ciblée du 12 décembre 2026
+Ajout de l'article NEP 600 révisée et du maillage vers les articles sur les comptes consolidés, petits groupes, mission du CAC, associations, procédure d'alerte et certification de durabilité.
